@@ -13,7 +13,7 @@ class Config:
     
     def __init__(self):
         # DeepSeek API Configuration
-        self.API_KEY = os.getenv("DEEPSEEK_API_KEY", "sk-eac4ed5191e84068989a3276eb0d99ce")
+        self.API_KEY = os.getenv("DEEPSEEK_API_KEY", "添加你的deepseekapi")
         self.API_URL = os.getenv("DEEPSEEK_API_URL", "https://api.deepseek.com/v1/chat/completions")
         self.MODEL = os.getenv("DEEPSEEK_MODEL", "deepseek-chat")
         
