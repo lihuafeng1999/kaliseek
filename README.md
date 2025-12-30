@@ -23,6 +23,7 @@ cd KaliSeek
 
 
 # 设置API密钥
+在config.py中填写你的deepseek的api密钥
 export DEEPSEEK_API_KEY='你的API密钥'
 ```
 
